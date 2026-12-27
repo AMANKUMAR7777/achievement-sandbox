@@ -2,3 +2,4 @@
 Personal sandbox repository for GitHub profile achievement experiments.
 
 - PR 1: initial sandbox entry
+- PR 2: admin-bypass unreviewed merge
